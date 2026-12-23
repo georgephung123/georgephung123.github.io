@@ -207,3 +207,105 @@ It’s a star that represents a save point! Thankfully.
 
 ![alt text](image-25.png)
 *The small "x" in the middle represents the star.*
+
+Heading further up, Mirabelle recognized this corridor as the “Death Corridor.” It was supposed to be a safe place, but the King left some traps behind; a job for me!
+
+I checked the pillars, but there was nothing, yet Mirabelle was still concerned about it, citing that people have died there.
+
+Siffrin assures Mira that nothing was there and everything is completely fine!
+
+
+![alt text](image-26.png)
+*I have a really bad feeling about this.*
+
+Oh boy, I was right. A huge rock fell on me; I died. How??? I didn’t think I did anything wrong.
+
+![alt text](image-27.png)
+*(insert somber music in the background)*
+
+I clicked replay because what else could I do?
+
+Immediately, I noticed something different. The dialogue box said “Loop 1”, whatever that means. I was sent back to the moment Siffrin woke up in the middle of the field. Mirabelle comes by and says the same dialogue from the beginning of the game, but I think Siffrin is aware of what happened.
+
+![alt text](image-29.png)
+*What an unpleasant jumpscare and music, I think he knows by now.*
+
+Siffrin is in his inner dialogue, basically berating himself for falling into a trap, killing him, and saying that it was his job.
+
+I went back in time. Interesting, this is likely a side effect of the King’s doing. Completely normal, I know. I also got the “Memory of Looping,” which grants me special abilities but can only be equipped by said person. 
+
+![alt text](image-30.png)
+
+Looking in my inventory, there is a memory for each character, including myself. Am I able to play each character and go back through their own individual experiences?
+
+I went back to the village, and Mira said the same dialogue to me. I had to act normal; thankfully, Mira thought I was still half asleep. With games such as these about time travel, I have the autonomy to slightly change my dialogue to change how other people respond, and this game fully takes advantage of that. The first time around, I wasn’t too enthusiastic about the sleepover, and it made Mirabelle upset. This time, I will be completely ecstatic about it! It worked wonderfully.
+
+I wonder if I can change my fate regarding when Mirabelle thanked everyone at the Clocktower, saying instead that I want to stay behind instead of going forward with them.
+
+This then popped up after I finished talking to Mirabelle.
+
+
+![alt text](image-31.png)
+*The lack of music unsettled me.*
+
+Who was that? I should go there regardless. But first, let’s go to the Change God! See what’s different there.
+
+I can still pick my small boosts, but they will be reset every time I get back to Dormont.
+
+I went through most of the NPCs again, but I noticed Siffrin's dialogue text is ever so slightly "incomplete." Maybe if I loop more, it'll get weirder? If so, why? I do not know.
+
+![alt text](image-32.png)
+*Notice the u and g.*
+
+I went straight to Isabeau, and the dialogue started as usual, but this time he mentioned the Favor Tree being “weird,” which he didn't mention last time. Can’t lie, I am a little scared.
+
+A rather strange figure appeared in front of my eyes: a star!
+
+![alt text](image-33.png)
+*Insert joyful, yet mischievous music.*
+
+It has a teasing personality, calling me stardust somewhat degradingly. They are well aware of who I am and the loops I am going through; perhaps they know a little *bit* too much about me.
+
+The figure introduced themselves as “Loop,” a very fitting name. They will help me out with loops (duh).
+
+They explained that I am stuck in a time loop, meaning that every time I die, I will loop back and will try all over again. 
+
+I certainly figured out that part.
+
+They also explained that I have to pick up everything again for each loop, until I “learn.”
+
+I was curious, but they did not elaborate.
+
+However, my weapons and my equipment will not be reset, which is great! I will also keep any Experience I have, but the rest of my party will not. I’m also able to tell them about loops, because why not? I don’t need help; after all, I’m the one guiding my friends along.
+
+I asked them how to progress, and they said: “How about not Dyingggg?”
+
+How cheeky of them.
+
+I asked them for advice; they gibed about me being *really* allergic to pineapples and not to consume them at all. They also noted that whenever I talk to my party in dialogue, two little triangles can occasionally appear. If I do see it, I’m able to zone out by pressing the SHIFT key. Zoning out makes me stop listening and makes conversations go quicker.
+
+I finally asked them why they are helping me. The music suddenly stopped playing.
+
+They gave a great answer; they think I deserve to be helped. They won’t have all the answers in the world, but having someone on your side to talk to is much better than dealing with this alone. 
+
+I personally completely agree with that sentiment, and it is extremely applicable to real-life scenarios; if you lost someone close to you, even though it still would be painful, it would be better if someone was on your side.
+
+They told me I can find them under the Favor Tree if I’m feeling stuck!
+
+I went to Bonnie, and I gave her the flower this time! (after I collected it again)
+
+She asked why and hesitantly took it. Not too sure how to gauge that reaction.
+
+I went to the tutorial kid again, and I actually got some useful lore from them. I asked them about why we fight using RPS (Rock Paper Scissors), and they said it is the basis of creation, of Craft.
+
+I got everyone again and went back to the Clocktower. Stardust came back internally and told me that I am able to zone out during conversations; however, they will be slightly different. Now, if something important does come up, I will automatically stop zoning out. I decide not to zone out for most conversations, and I do want to see the slight deviations that may or may not be important.
+
+I was not correct in predicting that I was able to say to Mirabelle that I want to stay behind; in hindsight, it would be quite silly to leave behind my friends.
+
+The same old dialogue appeared, but with minor changes.
+
+However, I did notice something much more apparent when encountering the first Sadness.
+
+![alt text](image-34.png)
+
+The greyed-out dialogue (which basically indicates that dialogue has been played already, but can be played again) has much more glitched-out characters compared to before, and is much more apparent compared to the top option. I chose the bottom option out of curiosity, and to help make Mirabelle feel better about herself.
